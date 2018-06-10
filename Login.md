@@ -1,0 +1,1 @@
+How would we connect players. Is a login gonna be required. How should we do the login. Google Login is super easy to use.
