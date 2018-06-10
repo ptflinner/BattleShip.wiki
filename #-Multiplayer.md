@@ -1,4 +1,3 @@
-# Multiplayer
 
 This game will connect players together to play over the internet. 
 
