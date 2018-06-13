@@ -1,10 +1,10 @@
 Java Style:
 
 <b>UpperCamelCase</b> for Class Names
-lowerCamelCase for variables, parameters, methods
-CONSTANT_CASE  for constants
+<b>lowerCamelCase</b> for variables, parameters, methods
+<b>CONSTANT_CASE</b>  for constants
 
-One declaration per line:
+One declaration per line:<br>
 Don't do int x,y,z;
 
 Braces should have the opening brace on the same line and the closing brace on a new line
