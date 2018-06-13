@@ -1,3 +1,4 @@
+Lots of this style will be from Google's Style Guides
 Java Style:
 
 <b>UpperCamelCase</b> for Class Names
