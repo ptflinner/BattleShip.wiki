@@ -1,6 +1,6 @@
 Java Style:
 
-UpperCamelCase for Class Names
+<b>UpperCamelCase</b> for Class Names
 lowerCamelCase for variables, parameters, methods
 CONSTANT_CASE  for constants
 
